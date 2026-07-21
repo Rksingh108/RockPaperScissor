@@ -1,0 +1,207 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body
+{
+    background-color: black;
+    
+}
+.maincontainer
+{
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+}
+.container
+{
+    width: 80%;
+    height: 400pxpx;
+    margin: 30px auto;
+    background: linear-gradient(120deg,rgb(205, 131, 131),rgb(188, 248, 188),rgb(173, 173, 241));
+    background-color: white;
+    padding: 30px;
+    border-radius: 40px;
+    box-shadow: 10px 8px 60px red;
+    
+}
+.container2
+{
+    margin: 10px auto;
+    width: 90%;
+    height: auto;
+    border: 2px solid red;
+    border-radius: 20px;
+    padding:10px 0px 20px 0px;
+
+}
+
+.heading
+{
+    font-style: italic;
+    color: red;
+    font-size: 2.2rem;
+    text-align: center;
+}
+.moves
+{
+    margin: 10px 0px 10px 0px;
+    color: purple;
+    font-size: 2rem;
+}
+.btnaction
+{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 3px 50px;
+    padding: 2rem;
+    border-radius: 1rem 3rem;
+}
+button
+{
+    border: none;
+    padding: 1rem;
+    border-radius: 5rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    box-shadow: 1px 2px 40px;
+    margin-bottom: 10px;
+   
+}
+.result
+{
+    padding: 2rem;
+    color: blue;
+}
+.score-board,.high-score-board
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0px 1rem 0px;
+    color: blueviolet;
+}
+
+h2
+{
+    margin: 10px 0px 10px;
+    color: red;
+}
+.history
+{
+    color: purple;
+    margin: 0px 0px 0px 10px;
+}
+
+
+@media screen and (max-width: 992px) {
+
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .moves {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .score-board,
+    .high-score-board {
+        gap: 1rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .heading {
+        font-size: 1.8rem;
+    }
+
+    .moves {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .btnaction {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+        font-size: 1rem;
+    }
+
+    .score-board,
+    .high-score-board {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .result {
+        text-align: center;
+        font-size: 1.2rem;
+    }
+
+    .history {
+        font-size: 0.95rem;
+    }
+
+    .reset {
+        position: static;
+        display: block;
+        margin: 20px auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 100%;
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .moves {
+        font-size: 1.1rem;
+    }
+
+    button {
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+
+    .score-board h3,
+    .high-score-board h3 {
+        font-size: 1rem;
+    }
+
+    .history {
+        font-size: 0.85rem;
+    }
+
+    .result {
+        font-size: 1rem;
+    }
+}
